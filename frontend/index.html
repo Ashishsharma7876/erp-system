@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🏢 ERP System</title>
+
+    <!-- Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./src/styles.css" />
+
+    <!-- React (CDN) -->
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+
+    <!-- Tooling / libs -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body class="bg-gray-100">
+    <div id="root"></div>
+
+    <!-- Keep Babel-in-browser for now; split into readable files -->
+    <script type="text/babel" src="./src/bootstrap.jsx"></script>
+    <script type="text/babel" src="./src/api/api.js"></script>
+
+    <script type="text/babel" src="./src/context/toast.jsx"></script>
+    <script type="text/babel" src="./src/context/auth.jsx"></script>
+
+    <script type="text/babel" src="./src/components/Sidebar.jsx"></script>
+
+    <script type="text/babel" src="./src/pages/LoginPage.jsx"></script>
+    <script type="text/babel" src="./src/pages/RegisterPage.jsx"></script>
+    <script type="text/babel" src="./src/pages/Dashboard.jsx"></script>
+    <script type="text/babel" src="./src/pages/HRPage.jsx"></script>
+    <script type="text/babel" src="./src/pages/FinancePage.jsx"></script>
+    <script type="text/babel" src="./src/pages/InventoryPage.jsx"></script>
+    <script type="text/babel" src="./src/pages/SalesPage.jsx"></script>
+    <script type="text/babel" src="./src/pages/PurchasePage.jsx"></script>
+    <script type="text/babel" src="./src/pages/AdminPage.jsx"></script>
+
+    <script type="text/babel" src="./src/app.jsx"></script>
+  </body>
+</html>
